@@ -1,0 +1,4 @@
+split,model,accuracy,spam_precision,spam_recall,spam_f1,false_positives,false_negatives
+development,Naive Bayes,0.988038,0.963636,0.946429,0.954955,4,6
+development,Logistic Regression,0.984450,1.000000,0.883929,0.938389,0,13
+test,Naive Bayes,0.989234,0.947826,0.973214,0.960352,6,3
